@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Alaa Saeed 👋
 
-<!--
-**AlaaSaeedM/AlaaSaeedM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Business & Financial Analytics
 
-Here are some ideas to get you started:
+I am a Data Analyst with 12+ years of experience in Accounting, Financial Operations, and Business Operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I combine business knowledge with data analytics to transform raw data into meaningful insights, monitor business performance, optimize operations, and support data-driven decisions.
+
+### 🛠️ Tools & Technologies
+
+- **Data Analysis:** Excel, SQL, Python
+- **Business Intelligence:** Power BI
+- **Databases & ERP:** Oracle
+- **Analytics:** KPI Tracking, Dashboard Development, Business Performance Analysis
+
+### 📊 Featured Projects
+
+- **Pizza Sales Analysis:** Sales trends, revenue performance, and product insights.
+- **Transportation Analysis:** Transportation costs, contractor performance, and operational KPIs.
+- **Business Performance:** Business metrics and performance monitoring.
+
+### 🌐 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/alaa-saeed-579706143/)
+- [Portfolio Website](#)
+
