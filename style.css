@@ -12,9 +12,20 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background: #071827;
     color: #ffffff;
     min-height: 100vh;
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(61, 255, 139, 0.10),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 15% 80%,
+            rgba(30, 120, 180, 0.13),
+            transparent 35%
+        ),
+        #071827;
 }
 
 section {
@@ -206,6 +217,13 @@ section {
     box-shadow:
         0 0 60px rgba(61,255,139,0.08),
         inset 0 0 30px rgba(255,255,255,0.03);
+    animation: floatCard 6s ease-in-out infinite;
+    transition: 0.4s;
+}
+
+.glass-card:hover {
+    border-color: #3DFF8B;
+    box-shadow: 0 0 45px rgba(61,255,139,0.18);
 }
 
 .glass-card p {
@@ -227,6 +245,7 @@ section {
         #071827
     );
     box-shadow: 0 0 60px rgba(61,255,139,0.35);
+    animation: orbGlow 4s ease-in-out infinite alternate;
 }
 
 .glass-card h2 {
@@ -281,23 +300,6 @@ section {
     }
 }
 
-/* ===== ANIMATED BACKGROUND ===== */
-
-body {
-    background:
-        radial-gradient(
-            circle at 80% 30%,
-            rgba(61, 255, 139, 0.10),
-            transparent 30%
-        ),
-        radial-gradient(
-            circle at 15% 80%,
-            rgba(30, 120, 180, 0.13),
-            transparent 35%
-        ),
-        #071827;
-}
-
 /* ===== SOFT GLOW ===== */
 
 .hero-visual::before {
@@ -325,18 +327,6 @@ body {
     }
 }
 
-/* ===== FLOATING GLASS CARD ===== */
-
-.glass-card {
-    animation: floatCard 6s ease-in-out infinite;
-    transition: 0.4s;
-}
-
-.glass-card:hover {
-    border-color: #3DFF8B;
-    box-shadow: 0 0 45px rgba(61,255,139,0.18);
-}
-
 @keyframes floatCard {
     0%, 100% {
         transform: translateY(0);
@@ -345,12 +335,6 @@ body {
     50% {
         transform: translateY(-12px);
     }
-}
-
-/* ===== ORB GLOW ===== */
-
-.orb {
-    animation: orbGlow 4s ease-in-out infinite alternate;
 }
 
 @keyframes orbGlow {
@@ -397,7 +381,7 @@ body {
     gap: 25px;
 }
 
-/* ===== GLASS CARDS ===== */
+/* ===== GLASS CARDS & SCROLL ANIMATION ===== */
 
 .project-card {
     background: rgba(255,255,255,0.045);
@@ -405,10 +389,20 @@ body {
     border-radius: 18px;
     overflow: hidden;
     backdrop-filter: blur(20px);
-    transition: 0.4s ease;
+    transition: opacity 0.7s ease, transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
-.project-card:hover {
+.project-card.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.project-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.project-card.show:hover {
     transform: translateY(-10px);
     border-color: rgba(61,255,139,0.7);
     box-shadow:
@@ -443,8 +437,6 @@ body {
     height: auto;
     max-width: 100%;
     border-radius: 8px;
-}
-.image-frame img {
     transition: transform 0.4s ease;
 }
 
@@ -685,6 +677,8 @@ body {
 .social-links {
     display: flex;
     justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
     gap: 30px;
     margin-top: 35px;
 }
@@ -733,16 +727,4 @@ body {
     color: #718596;
     font-size: 11px;
     margin-top: 25px;
-}
-/* ===== PROJECT SCROLL ANIMATION ===== */
-
-.project-card {
-    opacity: 0;
-    transform: translateY(40px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
-
-.project-card.show {
-    opacity: 1;
-    transform: translateY(0);
 }
